@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loading Animation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            text-align: center;
+            padding: 80px;
+        }
+
+        .loader {
+            width: 180px;
+            height: 180px;
+            border: 8px solid #dddddd;
+            border-top-color: #1565c0;
+            border-radius: 50%;
+            margin: auto;
+
+            /* Add animation properties */
+            animation: load 5s infinite ;
+            /* transition: transform 2s; */
+        }
+
+        /* Create your keyframes here */
+        @keyframes load{
+            0%{
+                /* transform:rotateX('0%') ; */
+                border-top-color: rgb(9, 65, 65);
+            }
+            25%{
+                /* transform: rotateX('50%''); */
+                border-top-color: red;
+            }
+             50%{
+              border-top-color: rgb(4, 0, 255);
+                /* transform: rotateX('75%');   */
+            }
+            100%{
+                border-top-color: rgb(109, 229, 153);
+                /* transform:rotateX('0%') */
+            } 
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="loader"></div>
+
+    <h2>Loading...</h2>
+
+</body>
+</html>
